@@ -1,0 +1,32 @@
+class Routes {
+  Routes._();
+  static const splash = '/';
+  static const onboarding = '/onboarding';
+  static const login = '/login';
+  static const otp = '/otp';
+  static const registerProfile = '/register-profile';
+  static const location = '/location';
+  static const shell = '/home';
+  static const category = '/category';
+  static const subCategory = '/subcategory';
+  static const search = '/search';
+  static const product = '/product';
+  static const bundle = '/bundle';
+  static const cart = '/cart';
+  static const checkout = '/checkout';
+  static const orderSuccess = '/order-success';
+  static const tracking = '/tracking';
+  static const orderDetails = '/order-details';
+  static const favorites = '/favorites';
+  static const lists = '/lists';
+  static const addresses = '/addresses';
+  static const payments = '/payments';
+  static const coupons = '/coupons';
+  static const subscriptions = '/subscriptions';
+  static const notifications = '/notifications';
+  static const help = '/help';
+  static const about = '/about';
+  static const editProfile = '/edit-profile';
+  static const scratch = '/scratch';
+  static const rewards = '/rewards';
+}

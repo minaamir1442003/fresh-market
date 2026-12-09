@@ -1,0 +1,53 @@
+name: fresh_market
+description: Super Market Fresh - grocery delivery app (Arabic / English), clean architecture, no backend.
+publish_to: none
+version: 1.0.0+17
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  flutter_local_notifications: ^18.0.1
+  url_launcher: ^6.3.1
+  timezone: ^0.10.0
+  flutter_timezone: ^4.1.0
+  flutter_scratch_card: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/products/
+    - assets/images/categories/
+    - assets/images/onboarding/
+    - assets/images/banners/
+    - assets/images/people/
+    - assets/images/app/
+    - assets/images/subcategories/
+    - assets/images/brands/
+    - assets/images/promos/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app/app_icon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  adaptive_icon_background: "assets/images/app/app_icon_background.png"
+  adaptive_icon_foreground: "assets/images/app/app_icon_foreground.png"
